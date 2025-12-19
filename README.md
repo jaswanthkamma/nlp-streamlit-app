@@ -100,15 +100,5 @@ pandas==2.1.1
 - Adding support for multi-language text processing.
 - Expanding text summarization to work with different summarization techniques.
 
-## Contributions
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/yourusername/nlp-streamlit-app/issues).
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
-**Author**: [Your Name](https://github.com/mvvr)  
-If you find this project helpful, consider giving it a ⭐ on [GitHub](https://github.com/mvvr/nlp-streamlit-app)!
+**Author**: [KAMMA JASWANTH](https://github.com/jaswanthkamma)  
